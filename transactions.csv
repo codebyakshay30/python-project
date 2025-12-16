@@ -1,0 +1,6 @@
+txn_id,amount,location,time
+T1,5000,Mumbai,10:00
+T2,16000,Delhi,11:00
+T3,3000,Pune,12:00
+T4,20000,Bangalore,13:30
+T5,8000,Chennai,14:20
